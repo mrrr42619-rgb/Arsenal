@@ -1,0 +1,33 @@
+ОТЧЁТ О ЯНДЕКС МУЗЫКЕ (собран из Арсенала)
+Собран: 24.11.2026 22:09:18
+
+[1] ПРИЛОЖЕНИЯ, КОТОРЫЕ ЗНАЕТ WINDOWS
+Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic   [ЊҐ¤Ё Ї«ҐҐа]
+Yandex.3MKL2CX6WZWNUG3ECBT3Y2ELDQ   [џ­¤ҐЄб Ѓа г§Ґа б Ђ«Ёб®© AI]
+ru.yandex.desktop.music   [џ­¤ҐЄб Њг§лЄ ]
+A025C540.Yandex.Music_vfvw9svesycw6!App   [џ­¤ҐЄб.Њг§лЄ ]
+
+[2] ПАКЕТЫ ЯНДЕКС МУЗЫКИ
+A025C540.Yandex.Music_vfvw9svesycw6 | C:\Program Files\WindowsApps\A025C540.Yandex.Music_4.54.8517.0_x64__vfvw9svesycw6 | Ok
+Microsoft.ZuneMusic_8wekyb3d8bbwe | C:\Program Files\WindowsApps\Microsoft.ZuneMusic_11.2606.19.0_x64__8wekyb3d8bbwe | Ok
+
+[3] ПАПКИ В WINDOWSAPPS
+[[папку прочитать не удалось]]
+
+[4] ЧТО ВИДИТ АРСЕНАЛ
+  вид=standard  exe=нет  окно=YandexMusic — проводник  служебный процесс=True
+
+[5] ПОДРОБНЫЙ ОТЧЁТ ПО ВЫБРАННОЙ ПРОГРАММЕ
+Программа: «Стандарт»
+Путь: c:\windows\explorer.exe
+Версия: обычная программа (открывается по пути)
+Сейчас: работает, окно «YandexMusic — проводник»
+
+[6] НАСТРОЙКИ
+  music_app = 'standard'
+  music_exe_sun = 'c:\\users\\ivan0\\appdata\\local\\programs\\yandexmusic\\яндекс музыка.exe'
+  music_exe_standard = 'c:\\windows\\explorer.exe'
+  music_aumid_sun = ''
+  music_aumid_standard = ''
+
+ГОТОВО
